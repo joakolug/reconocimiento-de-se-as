@@ -1,0 +1,19 @@
+GUÍA PARA EJECUTAR EL PROYECTO
+
+PASOS PARA CONFIGURAR EL ENTORNO
+
+1.  Abrir la carpeta del proyecto
+2.  abrir terminal en vs code
+3.  poner el siguentes comandos:
+    
+    1. python -m venv .venv
+    2. .venv\Scripts\activate
+    3. pip install numpy==1.24.4 protobuf==3.20.3 opencv-contrib-python==4.8.1.78 mediapipe==0.10.9
+
+
+NOTA: si no funcion "python" prueben con "py"
+
+IMPORTANTE: - Debes tener Python instalado (versión 3.10). -
+Puedes verificar tu versión con: python –version
+
+
